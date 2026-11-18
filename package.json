@@ -1,6 +1,6 @@
 {
   "name": "homebridge-yamaha-alexa-bridge",
-  "version": "1.0.6-beta.0",
+  "version": "1.0.6-beta.1",
   "description": "Control Yamaha MusicCast receivers with HomeKit, Siri, and Alexa",
   "main": "homebridge/index.js",
   "scripts": {
