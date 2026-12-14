@@ -5,8 +5,7 @@
   "main": "homebridge/index.js",
   "scripts": {
     "start": "node index.js",
-    "test": "node --test",
-    "postinstall": "patch-package"
+    "test": "node --test"
   },
   "keywords": [
     "homebridge-plugin",
@@ -19,8 +18,7 @@
   ],
   "license": "MIT",
   "dependencies": {
-    "patch-package": "^8.0.1",
-    "sinricpro": "^5.1.0"
+    "sinricpro": "^6.1.0"
   },
   "displayName": "Yamaha Alexa Bridge",
   "engines": {

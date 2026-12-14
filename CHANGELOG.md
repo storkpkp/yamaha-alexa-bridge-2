@@ -2,7 +2,11 @@
 
 ## 1.0.6-beta.1
 
-- Added this changelog to document the beta release series.
+### Changed
+
+- Upgraded Sinric Pro to 6.1.0, which handles relative volume adjustments and absolute volume reporting without the local patch.
+- Removed the Sinric Pro 5.1.0 patch and the `patch-package` install hook.
+- Report the Yamaha receiver's adjusted volume as a 0–100% absolute level after Alexa relative volume commands.
 
 ## 1.0.6-beta.0
 
